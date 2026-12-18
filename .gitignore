@@ -1,0 +1,32 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+dist/
+*.local
+
+# Runtime uploads & temp artifacts
+backend/uploads/*
+!backend/uploads/.gitkeep
+_backup_*/
+frontend/_backup_*/
+*.log
+.DS_Store
+Thumbs.db
